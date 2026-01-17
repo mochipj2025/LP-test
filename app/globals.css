@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  /* Neo-Japanesque Palette */
+  --color-aitetsu: #393f4c;   /* Primary: 藍鉄色 */
+  --color-yamabuki: #f8b500;  /* Accent: 山吹色 */
+  --color-kinari: #fcfaf2;    /* Background: 生成り色 */
+  --color-koizumi: #111111;   /* Text: 濃墨 */
+
+  /* Semantic Tokens */
+  --background: var(--color-kinari);
+  --foreground: var(--color-koizumi);
+  --primary: var(--color-aitetsu);
+  --accent: var(--color-yamabuki);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  
+  --color-aitetsu: var(--color-aitetsu);
+  --color-yamabuki: var(--color-yamabuki);
+  --color-kinari: var(--color-kinari);
+  --color-koizumi: var(--color-koizumi);
+
+  --font-serif: var(--font-zen-old-mincho), serif;
+  --font-sans: var(--font-zen-kaku-gothic-new), sans-serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden; /* Prevent horizontal scroll from animations */
+}
